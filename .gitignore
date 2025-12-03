@@ -2,6 +2,8 @@ env/
 __pycache__/
 node_modules/
 .serverless/
+# Ignorar archivos de configuración sensibles
+.env
 
 # Variables de entorno
 .env
