@@ -71,7 +71,7 @@
     }
   },
   "navbar": {
-    "dashboard": "Dashboard",
+    "dashboard": "Panel",
     "agenda": "Agenda",
     "box": "Box",
     "notifications": "Notificaciones",
@@ -357,5 +357,11 @@
     "unknown_box": "Box desconocido",
     "consult_time": "Hora",
     "type": "Tipo Consulta"
+  },
+  "admin_rotations": {
+    "title": "Gestión de Rotaciones",
+    "form_title": "Asignar Rol a Usuario",
+    "role_label": "Rol",
+    "assign_button": "Asignar Rol"
   }
 }
